@@ -1,0 +1,7 @@
+{
+  "name": "BugSnap AI",
+  "description": "Upload a UI screenshot and let Gemini AI automatically detect UI issues, generate bug reports, reproduction steps, and severity levels.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
